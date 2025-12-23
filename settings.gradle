@@ -1,0 +1,6 @@
+rootProject.name = 'retail-core'
+dependencyResolutionManagement {
+    repositories {
+        mavenCentral()
+    }
+}
